@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.parasaurpal.soundshelf",
+      "sha256_cert_fingerprints": [
+        "36:34:96:67:90:07:50:4B:54:10:C6:FD:4C:97:1E:64:DA:2F:DC:43:3E:65:13:35:5C:13:7F:A7:30:77:82:DA"
+      ]
+    }
+  }
+]
